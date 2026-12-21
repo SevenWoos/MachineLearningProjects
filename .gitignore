@@ -69,3 +69,6 @@ bert_multilabel_epoch*/
 bert_multilabel_full_epoch*/
 bert_multilabel_v1/
 bert_goemotions_v1/
+
+# Test Files
+nlp/1_nlp_classifier/multi_label_classifiers/logistic_regression/test_lr4.ipynb
