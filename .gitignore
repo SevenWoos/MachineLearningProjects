@@ -72,3 +72,7 @@ bert_goemotions_v1/
 
 # Test Files
 nlp/1_nlp_classifier/multi_label_classifiers/logistic_regression/test_lr4.ipynb
+
+# Folders
+spam_v_ham/
+basics/
